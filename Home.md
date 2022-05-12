@@ -1,7 +1,7 @@
 ---------- HI! ----------
 - UML:
 
-![UML](https://user-images.githubusercontent.com/94495770/167853600-186333cf-2378-4b63-af29-a72af58d04ce.svg)
+![portfolioUML](https://user-images.githubusercontent.com/94495770/168092907-8dd6ce05-fafe-4044-9c78-82e0c4796fe3.png)
 
 - DER:
 
